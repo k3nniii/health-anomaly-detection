@@ -1,0 +1,12 @@
+[7] MODEL COMPARISON
+================================================================================
+               accuracy precision    recall  f1_score inference_time attack_precision attack_recall attack_f1
+Random Forest  0.914216  0.905477  0.914216  0.909307       0.084036         0.673797      0.616137  0.643678
+XGBoost        0.949449  0.944548  0.949449  0.945201       0.023477         0.855072      0.721271  0.782493
+CNN-LSTM       0.807292  0.921572  0.807292   0.84573       0.605166         0.384778      0.889976  0.537269
+
+🏆 Best F1: XGBoost (0.9452)
+🏆 Best Attack F1: XGBoost (0.7825)
+WARNING:absl:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`.
+
+✅ PIPELINE COMPLETED - Normal class handled correctly!

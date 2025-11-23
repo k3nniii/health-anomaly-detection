@@ -1,0 +1,15 @@
+"""
+This file lists the Python dependencies required for the backend application.
+Each line specifies a package that needs to be installed.
+"""
+
+flask
+flask-cors
+numpy
+pandas
+scikit-learn
+xgboost
+tensorflow
+joblib
+python-dotenv
+category_encoders
